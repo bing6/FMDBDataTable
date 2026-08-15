@@ -1,3 +1,5 @@
+
+
 # FMDBDataTable
 
     这是一个简易的ORM工具,只需要几步就可以完成对单表的CRUD操作.
@@ -39,7 +41,7 @@
 	- (FMDTContext *)user {
 	    /**
 	     *  缓存FMDTContext对象,第一次创建时会自动生成表结构
-	     *  默认存储在默认会存储在沙盒下的Library/Caches/{Bundle Identifier}.db,
+	     *  默认会存储在沙盒下的Library/Caches/{Bundle Identifier}.db,
 	     *  如果想要对每一个用户生成一个库,可以自定义Path,
 	     *  使用[self cacheWithClass: dbPath:]方法
 	     */
@@ -210,4 +212,3 @@
 # Installation
 
 pod 'FMDBDataTable'
-
